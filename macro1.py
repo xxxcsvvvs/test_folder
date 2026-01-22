@@ -98,4 +98,4 @@ while True:
         if found:
             print("매크로 다시 시작")
             running = True
-        time.sleep(10)  # 대기 (CPU 보호)/강화
+        time.sleep(10)  # 대기 (CPU 보호)/강화 수정본
